@@ -1,0 +1,15 @@
+table{
+     /* border: 1px solid black; */
+     border-collapse: collapse ;
+}
+th, td {
+    /* border: 1px solid black; */
+    padding: 10px;
+}
+
+tr:nth-child(odd){
+    background-color: rgb(179, 216, 243);
+}
+tr:nth-child(1){
+    background-color: rgb(40, 161, 227);
+}
